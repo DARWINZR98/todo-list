@@ -5,7 +5,7 @@ let lista = document.getElementById("lista");
 botonAgregar.addEventListener("click", () =>{
     //verifica si el input esta vacio.
     if(input.value == ""){
-        alert("valio");
+        alert("vacio");
     }else{
     //agregar datos a una lista.
     let tarea = input.value;
