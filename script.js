@@ -17,7 +17,7 @@ botonAgregar.addEventListener("click", () =>{
     //agregar el boton eliminar a cada elemento de la lista.
     let btnEliminar = document.createElement("button");
     btnEliminar.textContent = "Eliminar";
-    lista.appendChild(btnEliminar);
+    li.appendChild(btnEliminar);
 
     //eliminar elementos de la lista.  
     btnEliminar.addEventListener("click", () => {
@@ -58,6 +58,8 @@ boton.addEventListener("click", () =>{
 
     }
 }); */
+
+
 
 
 
